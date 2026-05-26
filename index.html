@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JDX – Online Math Tutoring</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="scroll-smooth bg-slate-50 text-slate-900 font-sans antialiased" style="scroll-behavior:smooth;">
+
+    <header class="bg-white shadow sticky top-0 z-50"
+        style="position:sticky; top:0; z-index:50; background:#ffffff; box-shadow:0 4px 16px rgba(0,0,0,0.08);">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8"
+            style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; padding:1rem; max-width:1120px; margin:0 auto;">
+            <div class="flex items-center gap-3">
+                <div class="rounded-2xl bg-emerald-700 px-3 py-2 text-white shadow-sm">
+                    <span class="font-bold">JDX</span>
+                </div>
+                <div>
+                    <p class="text-lg font-semibold">JDX Math</p>
+                    <p class="text-sm text-slate-500">Online Math Tutoring</p>
+                </div>
+            </div>
+            <nav class="relative"
+                style="position:relative; display:flex; align-items:center; overflow-x:auto; white-space:nowrap; gap:0.75rem; font-size:0.875rem; font-weight:500; color:#334155; -webkit-overflow-scrolling:touch; padding-bottom:0.25rem;">
+                <a href="#home" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Home</a>
+                <a href="#courses" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Courses</a>
+                <a href="#tutors" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Tutors</a>
+                <a href="#downloads" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Downloads</a>
+                <a href="#live" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Live
+                    Class</a>
+                <a href="#book" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Book
+                    Lesson</a>
+                <a href="#contact" class="rounded-full px-4 py-2 transition hover:bg-slate-100"
+                    style="display:inline-flex; flex:0 0 auto; border-radius:9999px; padding:0.5rem 1rem;">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home"
+            class="relative overflow-hidden bg-gradient-to-br from-slate-950 to-emerald-700 px-4 py-20 text-white sm:px-6 lg:px-8">
+            <div class="absolute inset-0 opacity-30">
+                <div class="absolute left-0 top-1/2 h-40 w-40 rounded-full bg-emerald-400 blur-3xl"></div>
+                <div class="absolute right-0 top-0 h-56 w-56 rounded-full bg-slate-500 blur-3xl"></div>
+            </div>
+            <div class="relative mx-auto max-w-7xl">
+                <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                    <div>
+                        <p
+                            class="inline-flex rounded-full bg-white/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.24em] text-emerald-200">
+                            Math made simple</p>
+                        <h1 class="mt-6 text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">Master mathematics
+                            with confidence.</h1>
+                        <p class="mt-6 max-w-3xl text-base leading-8 text-slate-200 sm:text-lg">Expert 1-on-1 tutoring,
+                            live lessons, and exam-ready lessons for primary through university students. Join live
+                            sessions, track progress, and build real math skills.</p>
+                        <div class="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+                            <a href="#book"
+                                class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-base font-semibold text-slate-900 shadow-lg shadow-emerald-900/20 transition hover:bg-slate-100">Book
+                                a Lesson</a>
+                            <a href="#live"
+                                class="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/10 px-6 py-3 text-base font-semibold text-white transition hover:bg-white/20">Join
+                                Live Class</a>
+                        </div>
+                    </div>
+                    <div
+                        class="rounded-[2rem] bg-white/5 p-8 shadow-2xl shadow-slate-950/20 ring-1 ring-white/10 backdrop-blur-xl">
+                        <div class="flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-white/10 p-6">
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.3em] text-slate-200">Success rate</p>
+                                <p class="mt-2 text-3xl font-semibold">98%</p>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-[0.3em] text-slate-200">Avg. rating</p>
+                                <p class="mt-2 text-3xl font-semibold">4.9/5</p>
+                            </div>
+                        </div>
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl bg-white/10 p-6">
+                                <p class="text-sm text-slate-200">Live sessions weekly</p>
+                                <p class="mt-3 text-2xl font-semibold">12+</p>
+                            </div>
+                            <div class="rounded-3xl bg-white/10 p-6">
+                                <p class="text-sm text-slate-200">Tutors available</p>
+                                <p class="mt-3 text-2xl font-semibold">20+</p>
+                            </div>
+                        </div>
+                        <div class="mt-8 rounded-3xl bg-gradient-to-r from-emerald-500 to-teal-400 p-6 text-slate-950">
+                            <p class="text-sm uppercase tracking-[0.24em] font-semibold">Next Live Class</p>
+                            <p class="mt-3 text-xl font-semibold">Algebra Revision</p>
+                            <p class="mt-2 text-sm">Today at 3:00 PM – Mrs. Adeola</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+                    <div>
+                        <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Why JDX</p>
+                        <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">A stronger, smarter math
+                            experience.</h2>
+                    </div>
+                    <div class="grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-3">
+                        <div class="rounded-3xl bg-emerald-50 p-4 text-center">
+                            <p class="text-3xl font-semibold text-emerald-700">95%</p>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Retained students</p>
+                        </div>
+                        <div class="rounded-3xl bg-emerald-50 p-4 text-center">
+                            <p class="text-3xl font-semibold text-emerald-700">24/7</p>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Support access</p>
+                        </div>
+                        <div class="rounded-3xl bg-emerald-50 p-4 text-center">
+                            <p class="text-3xl font-semibold text-emerald-700">200+</p>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Lessons delivered</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 grid gap-6 lg:grid-cols-3">
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <div
+                            class="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-emerald-100 text-emerald-700">
+                            <i class="fas fa-chalkboard-teacher text-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Trusted Tutors</h3>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Expert math teachers who simplify concepts and
+                            keep lessons engaging.</p>
+                    </div>
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <div
+                            class="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-emerald-100 text-emerald-700">
+                            <i class="fas fa-video text-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Live Lessons</h3>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Interactive sessions with screen sharing,
+                            instant feedback, and problem walkthroughs.</p>
+                    </div>
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <div
+                            class="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-emerald-100 text-emerald-700">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Exam Ready</h3>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Prepared lessons for school exams, WAEC, NECO,
+                            and university tests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="py-16 px-4 bg-slate-100 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="text-center">
+                    <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Course Levels</p>
+                    <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">Math lessons for every stage</h2>
+                    <p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600">From early numeracy to advanced
+                        university topics, our sessions build mastery through practice and clarity.</p>
+                </div>
+
+                <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-500">Primary</p>
+                        <h3 class="mt-4 text-xl font-semibold text-slate-900">Foundations</h3>
+                        <p class="mt-3 text-sm leading-7 text-slate-600">Arithmetic, geometry, and confidence for young
+                            learners.</p>
+                    </div>
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-500">JSS</p>
+                        <h3 class="mt-4 text-xl font-semibold text-slate-900">Junior Secondary</h3>
+                        <p class="mt-3 text-sm leading-7 text-slate-600">Algebra, patterns, and exam preparation for
+                            junior secondary.</p>
+                    </div>
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-500">SSS</p>
+                        <h3 class="mt-4 text-xl font-semibold text-slate-900">Senior Secondary</h3>
+                        <p class="mt-3 text-sm leading-7 text-slate-600">Trigonometry, calculus basics, and WAEC/NECO
+                            readiness.</p>
+                    </div>
+                    <div class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200">
+                        <p class="text-sm uppercase tracking-[0.24em] text-slate-500">University</p>
+                        <h3 class="mt-4 text-xl font-semibold text-slate-900">Advanced Math</h3>
+                        <p class="mt-3 text-sm leading-7 text-slate-600">Calculus, linear algebra, statistics, and more.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tutors" class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="text-center">
+                    <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Tutors</p>
+                    <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">Meet our expert tutors</h2>
+                    <p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600">Experienced educators with strong
+                        math credentials and a passion for helping students succeed.</p>
+                </div>
+
+                <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+                    <div
+                        class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200 hover:-translate-y-1 transition">
+                        <div
+                            class="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-50 text-3xl text-emerald-700">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Tutor A. Johnson</h3>
+                        <p class="mt-2 text-sm text-slate-600">BSc Math, MSc Ed | 5+ years experience</p>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Simplifies tough math topics with guided
+                            examples and exam strategies.</p>
+                    </div>
+                    <div
+                        class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200 hover:-translate-y-1 transition">
+                        <div
+                            class="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-50 text-3xl text-emerald-700">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Tutor B. Okafor</h3>
+                        <p class="mt-2 text-sm text-slate-600">BSc Statistics, PGD Education</p>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Ideal for data, probability, and exam question
+                            breakdowns.</p>
+                    </div>
+                    <div
+                        class="rounded-[2rem] bg-white p-8 shadow-lg ring-1 ring-slate-200 hover:-translate-y-1 transition">
+                        <div
+                            class="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-50 text-3xl text-emerald-700">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="mt-6 text-xl font-semibold text-slate-900">Tutor C. Adeyemi</h3>
+                        <p class="mt-2 text-sm text-slate-600">BSc Math, MSc Pure Math</p>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Supports advanced college-level topics and exam
+                            preparation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="live" class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl rounded-[2rem] bg-white p-10 shadow-2xl ring-1 ring-slate-200">
+                <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+                    <div>
+                        <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Live Class</p>
+                        <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">Join our next live math
+                            session.</h2>
+                        <p class="mt-4 text-sm leading-7 text-slate-600">Watch live teaching, ask questions instantly,
+                            and access downloadable class notes after each session.</p>
+                        <div class="mt-8 flex flex-wrap gap-4">
+                            <a href="#book"
+                                class="inline-flex items-center justify-center rounded-full bg-emerald-700 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-emerald-800">Reserve
+                                your seat</a>
+                            <a href="#home"
+                                class="inline-flex items-center justify-center rounded-full border border-emerald-700 px-6 py-3 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-50">View
+                                schedule</a>
+                        </div>
+                    </div>
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-[1.5rem] border border-slate-200 bg-emerald-50 p-6">
+                            <p class="text-sm uppercase tracking-[0.24em] text-emerald-700">Next Session</p>
+                            <h3 class="mt-3 text-xl font-semibold text-slate-900">Algebra Revision</h3>
+                            <p class="mt-2 text-sm text-slate-600">Today • 3:00 PM • Mrs. Adeola</p>
+                        </div>
+                        <div class="rounded-[1.5rem] border border-slate-200 bg-slate-900 p-6 text-white">
+                            <p class="text-sm uppercase tracking-[0.24em] text-emerald-300">Live tools</p>
+                            <ul class="mt-4 space-y-3 text-sm leading-7">
+                                <li>• Real-time quizzes</li>
+                                <li>• Screen sharing</li>
+                                <li>• Instant feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Downloads, Testimonials, FAQ -->
+        <section id="downloads" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
+            <div class="mx-auto max-w-7xl">
+                <div class="text-center">
+                    <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Resources</p>
+                    <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">Download class notes & resources
+                    </h2>
+                    <p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600">Get printable notes and practice
+                        materials for every session.</p>
+                </div>
+
+                <div class="mt-8 grid gap-6 md:grid-cols-3">
+                    <div class="rounded-[1.5rem] bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h3 class="font-semibold text-slate-900">Algebra Revision</h3>
+                        <p class="mt-2 text-sm text-slate-600">Class notes and worked examples.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm text-slate-500">PDF • 120 KB</span>
+                            <a href="assets/notes/algebra_revision.pdf" download data-label="Algebra Revision"
+                                class="download-btn inline-flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800">Download</a>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.5rem] bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h3 class="font-semibold text-slate-900">Practice Questions</h3>
+                        <p class="mt-2 text-sm text-slate-600">Mixed-level practice set.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm text-slate-500">ZIP • 80 KB</span>
+                            <a href="assets/notes/practice_questions.pdf" download data-label="Practice Questions"
+                                class="download-btn inline-flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800">Download</a>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.5rem] bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h3 class="font-semibold text-slate-900">Course Syllabus</h3>
+                        <p class="mt-2 text-sm text-slate-600">Full course breakdown and objectives.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-sm text-slate-500">PDF • 50 KB</span>
+                            <a href="assets/notes/syllabus.pdf" download data-label="Course Syllabus"
+                                class="download-btn inline-flex items-center gap-2 rounded-full bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800">Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="text-center">
+                    <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">Testimonials</p>
+                    <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">What students and parents say
+                    </h2>
+                </div>
+                <div class="mt-8 grid gap-6 md:grid-cols-3">
+                    <blockquote class="rounded-[1.5rem] bg-emerald-50 p-6 text-slate-900 shadow ring-1 ring-slate-200">
+                        <p class="italic">"My daughter's confidence improved after just 4 lessons. Clear teaching and
+                            great resources."</p>
+                        <footer class="mt-4 text-sm font-semibold">— Mrs. I. Eze</footer>
+                    </blockquote>
+                    <blockquote class="rounded-[1.5rem] bg-emerald-50 p-6 text-slate-900 shadow ring-1 ring-slate-200">
+                        <p class="italic">"The live quizzes and notes helped me score higher in my mock exams."</p>
+                        <footer class="mt-4 text-sm font-semibold">— Tunde, SSS 3</footer>
+                    </blockquote>
+                    <blockquote class="rounded-[1.5rem] bg-emerald-50 p-6 text-slate-900 shadow ring-1 ring-slate-200">
+                        <p class="italic">"Responsive tutors and well-structured lessons — highly recommended."</p>
+                        <footer class="mt-4 text-sm font-semibold">— Mr. K. Ahmed</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-16 px-4 bg-slate-50 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="text-center">
+                    <p class="text-sm uppercase tracking-[0.24em] text-emerald-600">FAQ</p>
+                    <h2 class="mt-3 text-3xl font-semibold text-slate-900 sm:text-4xl">Frequently asked questions</h2>
+                </div>
+                <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                    <div class="rounded-2xl bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h4 class="font-semibold">How do live classes work?</h4>
+                        <p class="mt-2 text-sm text-slate-600">Join via the meeting link sent after booking. Live tools
+                            include quizzes and screen sharing.</p>
+                    </div>
+                    <div class="rounded-2xl bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h4 class="font-semibold">Can I get recordings?</h4>
+                        <p class="mt-2 text-sm text-slate-600">Recordings and notes are added to the Downloads section
+                            after each session.</p>
+                    </div>
+                    <div class="rounded-2xl bg-white p-6 shadow ring-1 ring-slate-200">
+                        <h4 class="font-semibold">What payment methods are accepted?</h4>
+                        <p class="mt-2 text-sm text-slate-600">We accept bank transfers and mobile payments; contact
+                            support for details.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="book" class="py-16 px-4 bg-gradient-to-r from-slate-950 to-emerald-700 text-white sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl">
+                <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                    <div>
+                        <p class="text-sm uppercase tracking-[0.24em] text-emerald-200">Book a Lesson</p>
+                        <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">Reserve your next math session.</h2>
+                        <p class="mt-4 max-w-2xl text-sm leading-7 text-slate-200">Tell us your level, topic, and
+                            preferred time. We’ll match you with a tutor and send your meeting link quickly.</p>
+                        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                            <div class="rounded-3xl bg-white/10 p-6 shadow-sm ring-1 ring-slate-200">
+                                <p class="text-sm font-semibold text-white">Fast matching</p>
+                                <p class="mt-2 text-sm text-slate-200">Tutors chosen for your goals.</p>
+                            </div>
+                            <div class="rounded-3xl bg-white/10 p-6 shadow-sm ring-1 ring-slate-200">
+                                <p class="text-sm font-semibold text-white">Flexible times</p>
+                                <p class="mt-2 text-sm text-slate-200">Sessions that suit your schedule.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="rounded-[2rem] bg-slate-100 p-8 shadow-2xl ring-1 ring-slate-200 text-slate-900">
+                        <div class="grid gap-4 mb-4 md:grid-cols-2">
+                            <div>
+                                <label class="block text-sm font-semibold mb-1">Full Name</label>
+                                <input type="text" placeholder="Your name"
+                                    class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-1">Email</label>
+                                <input type="email" placeholder="you@example.com"
+                                    class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200" />
+                            </div>
+                        </div>
+                        <div class="grid gap-4 mb-4 md:grid-cols-2">
+                            <div>
+                                <label class="block text-sm font-semibold mb-1">Level</label>
+                                <select
+                                    class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+                                    <option>Primary</option>
+                                    <option>JSS</option>
+                                    <option>SSS</option>
+                                    <option>University</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-1">Preferred Time</label>
+                                <input type="datetime-local"
+                                    class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200" />
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-1">Topics / Problems (optional)</label>
+                            <textarea rows="4" placeholder="Geometry, Algebra, Calculus, etc."
+                                class="w-full rounded-2xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full rounded-2xl bg-emerald-700 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-emerald-800">Send
+                            Booking Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="bg-slate-950 text-slate-300 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-7xl grid gap-10 lg:grid-cols-3">
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">JDX – Math Only</h3>
+                <p class="text-sm leading-7 text-slate-400">Online math tutoring for students in Nigeria and beyond.
+                    Focus, clarity, and results.</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">Contact Us</h3>
+                <p class="text-sm leading-7 text-slate-400">Phone: +234 9131557676</p>
+                <p class="text-sm leading-7 text-slate-400">Support: jdx-support@gmail.com</p>
+                <p class="text-sm leading-7 text-slate-400">WhatsApp: +234 9131557676</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-3">Quick Links</h3>
+                <ul class="space-y-3 text-sm text-slate-400">
+                    <li><a href="#home" class="transition hover:text-white">Home</a></li>
+                    <li><a href="#courses" class="transition hover:text-white">Courses</a></li>
+                    <li><a href="#tutors" class="transition hover:text-white">Tutors</a></li>
+                    <li><a href="#live" class="transition hover:text-white">Live Class</a></li>
+                    <li><a href="#book" class="transition hover:text-white">Book Lesson</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-10 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">&copy; 2026 JDX. All rights
+            reserved.</div>
+    </footer>
+
+    <div id="download-toast"
+        class="pointer-events-none fixed bottom-6 right-6 z-50 hidden rounded-full bg-emerald-700 px-4 py-3 text-sm font-semibold text-white shadow-xl opacity-0 transition-opacity duration-300">
+        Starting download...
+    </div>
+
+    <script>
+        const toast = document.getElementById('download-toast');
+        const showToast = (message) => {
+            if (!toast) return;
+            toast.textContent = message;
+            toast.classList.remove('hidden', 'opacity-0');
+            toast.classList.add('opacity-100');
+            setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+                setTimeout(() => toast.classList.add('hidden'), 300);
+            }, 1800);
+        };
+
+        document.addEventListener('click', function (e) {
+            const btn = e.target.closest('.download-btn');
+            if (!btn) return;
+            try {
+                const original = btn.innerHTML;
+                const label = btn.dataset.label || 'Resource';
+                btn.innerHTML = 'Downloading...';
+                showToast(`${label} download started`);
+                setTimeout(() => { btn.innerHTML = original; }, 1200);
+            } catch (err) { console.error(err); }
+        });
+
+    </script>
+
+</body>
+
+</html>
